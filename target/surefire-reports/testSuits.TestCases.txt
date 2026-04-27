@@ -1,0 +1,8 @@
+-------------------------------------------------------------------------------
+Test set: testSuits.TestCases
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 13.473 s <<< FAILURE! - in testSuits.TestCases
+bookOutstation(testSuits.TestCases)  Time elapsed: 8.836 s  <<< FAILURE!
+java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.JavascriptExecutor.executeScript(String, Object[])" because "js1" is null
+	at testSuits.TestCases.bookOutstation(TestCases.java:29)
+
